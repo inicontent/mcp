@@ -1,17 +1,17 @@
 {
   "name": "@inicontent/mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for Inicontent CMS databases — scoped-session REST tools for AI agents",
   "type": "module",
   "bin": {
-    "inicontent-mcp": "./dist/index.js"
+    "inicontent-mcp": "dist/index.js"
   },
   "files": [
     "dist",
     "README.md"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && chmod +x dist/index.js",
     "prepublishOnly": "npm run build",
     "test": "npm run build && node --test tests/"
   },
