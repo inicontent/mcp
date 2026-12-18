@@ -21,7 +21,7 @@ function fakeClient() {
       };
     }
     if (method === "listRegions") {
-      return { result: [{ code: "eu", apiUrl: "https://eu.api.inicontent.com/" }] };
+      return { result: [{ code: "eu", apiUrl: "https://eu-api.inicontent.com/" }] };
     }
     return { result: { ok: true }, code: 200 };
   };
