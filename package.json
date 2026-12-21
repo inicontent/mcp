@@ -11,7 +11,7 @@
     "README.md"
   ],
   "scripts": {
-    "build": "node init && tsc && chmod +x dist/index.js",
+    "build": "tsc && chmod +x dist/index.js",
     "example:dry-run": "npm run build && node examples/agent-dry-run.mjs",
     "prepublishOnly": "npm run build",
     "test": "npm run build && node --test tests/"
